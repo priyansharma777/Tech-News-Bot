@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-11-28
+# 📰 Daily Tech News — 2026-11-29
 
-_Last updated: 2026-11-28 08:15 UTC_
+_Last updated: 2026-11-29 07:48 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)** — 211 pts, 43 comments ([discussion](https://news.ycombinator.com/item?id=50674218))
-2. **[Loom seamlessly combines weaving, knitting and braiding](https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding)** — 60 pts, 3 comments ([discussion](https://news.ycombinator.com/item?id=50632052))
-3. **[Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)** — 339 pts, 134 comments ([discussion](https://news.ycombinator.com/item?id=50672565))
-4. **[The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)** — 296 pts, 67 comments ([discussion](https://news.ycombinator.com/item?id=50657346))
-5. **[GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)** — 427 pts, 267 comments ([discussion](https://news.ycombinator.com/item?id=50643158))
-6. **[Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer)** — 507 pts, 263 comments ([discussion](https://news.ycombinator.com/item?id=50668145))
-7. **[Paolo Soleri built a utopian eco-city in the Arizona desert](https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona)** — 38 pts, 5 comments ([discussion](https://news.ycombinator.com/item?id=50666724))
-8. **[Sydney Fire Ant Infestation](https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812)** — 48 pts, 22 comments ([discussion](https://news.ycombinator.com/item?id=50650253))
-9. **[Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64)** — 291 pts, 93 comments ([discussion](https://news.ycombinator.com/item?id=50669765))
-10. **[What Is the Metabolism-First Theory for the Origin of Life?](https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/)** — 8 pts, 2 comments ([discussion](https://news.ycombinator.com/item?id=50644341))
+1. **[Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)** — 225 pts, 62 comments ([discussion](https://news.ycombinator.com/item?id=50684400))
+2. **[Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)** — 31 pts, 6 comments ([discussion](https://news.ycombinator.com/item?id=50685334))
+3. **[FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)** — 14 pts, 2 comments ([discussion](https://news.ycombinator.com/item?id=50685643))
+4. **[People who refuse to let their gadgets die](https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/)** — 34 pts, 18 comments ([discussion](https://news.ycombinator.com/item?id=50656350))
+5. **[Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)** — 93 pts, 6 comments ([discussion](https://news.ycombinator.com/item?id=50641990))
+6. **[Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)** — 443 pts, 128 comments ([discussion](https://news.ycombinator.com/item?id=50681616))
+7. **[PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)** — 295 pts, 126 comments ([discussion](https://news.ycombinator.com/item?id=50682659))
+8. **[The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)** — 326 pts, 195 comments ([discussion](https://news.ycombinator.com/item?id=50682381))
+9. **[Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)** — 72 pts, 28 comments ([discussion](https://news.ycombinator.com/item?id=50683972))
+10. **[Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)** — 391 pts, 217 comments ([discussion](https://news.ycombinator.com/item?id=50681509))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** — ⭐ 13900 — `Rust`  
+1. **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** — ⭐ 14218 — `Rust`  
    An attempt at running GTA VI on PC
-2. **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** — ⭐ 4484 — `Rust`  
+2. **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** — ⭐ 7505 — `Rust`  
    VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
-3. **[fxceless/victory-fork](https://github.com/fxceless/victory-fork)** — ⭐ 3368 — `Rust`  
+3. **[fxceless/victory-fork](https://github.com/fxceless/victory-fork)** — ⭐ 3390 — `Rust`  
    Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
-4. **[ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy)** — ⭐ 3028 — `Python`  
+4. **[ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy)** — ⭐ 3359 — `Python`  
    A continuation of Leonida, the Xbox > PC port interface for GTA VI
-5. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** — ⭐ 2511 — `TypeScript`  
-   The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
-6. **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** — ⭐ 2388 — `Assembly`  
+5. **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** — ⭐ 3218 — `Assembly`  
    Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
-7. **[os6/nospeaker](https://github.com/os6/nospeaker)** — ⭐ 2000 — `Swift`  
-   make your macbook's trackpad talk using its haptic motor
-8. **[Reukix/Reloc](https://github.com/Reukix/Reloc)** — ⭐ 1936 — `Swift`  
+6. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** — ⭐ 3117 — `TypeScript`  
+   The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
+7. **[Reukix/Reloc](https://github.com/Reukix/Reloc)** — ⭐ 2861 — `Swift`  
    iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)
-9. **[crhywun/g1-acq](https://github.com/crhywun/g1-acq)** — ⭐ 1825 — `JavaScript`  
-   No description provided.
-10. **[Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop)** — ⭐ 1693 — `Rust`  
-   Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in
+8. **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** — ⭐ 1934 — `JavaScript`  
+   100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+9. **[Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer)** — ⭐ 1800 — `C#`  
+   Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.
+10. **[quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor)** — ⭐ 1773 — `Python`  
+   Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
