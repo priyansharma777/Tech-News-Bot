@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-02
+# 📰 Daily Tech News — 2026-12-04
 
-_Last updated: 2026-12-02 21:51 UTC_
+_Last updated: 2026-12-04 01:19 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)** — 199 pts, 63 comments ([discussion](https://news.ycombinator.com/item?id=50735572))
-2. **[NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)** — 1281 pts, 754 comments ([discussion](https://news.ycombinator.com/item?id=50730738))
-3. **[What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)** — 264 pts, 87 comments ([discussion](https://news.ycombinator.com/item?id=50734452))
-4. **[Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)** — 57 pts, 4 comments ([discussion](https://news.ycombinator.com/item?id=50736464))
-5. **[Apple honors Warren Buffett on their homepage](https://www.apple.com)** — 246 pts, 77 comments ([discussion](https://news.ycombinator.com/item?id=50732263))
-6. **[Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)** — 123 pts, 63 comments ([discussion](https://news.ycombinator.com/item?id=50733552))
-7. **[Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793)** — 114 pts, 23 comments ([discussion](https://news.ycombinator.com/item?id=50733624))
-8. **[OpenSSH Post-Quantum Cryptography](https://www.openssh.org/pq.html)** — 55 pts, 5 comments ([discussion](https://news.ycombinator.com/item?id=50734745))
-9. **[Nvidia Partners with SpaceX to Launch Datacenters into Space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)** — 197 pts, 564 comments ([discussion](https://news.ycombinator.com/item?id=50730556))
-10. **[AI adoption is an org design problem](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem)** — 70 pts, 38 comments ([discussion](https://news.ycombinator.com/item?id=50733215))
+1. **[NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)** — 361 pts, 151 comments ([discussion](https://news.ycombinator.com/item?id=50751083))
+2. **[Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)** — 171 pts, 38 comments ([discussion](https://news.ycombinator.com/item?id=50751970))
+3. **[How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)** — 502 pts, 415 comments ([discussion](https://news.ycombinator.com/item?id=50748168))
+4. **[Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)** — 616 pts, 229 comments ([discussion](https://news.ycombinator.com/item?id=50749139))
+5. **[I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong](https://drawsolve.com/blog/building-with-ai)** — 17 pts, 4 comments ([discussion](https://news.ycombinator.com/item?id=50754860))
+6. **[Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)** — 290 pts, 48 comments ([discussion](https://news.ycombinator.com/item?id=50750276))
+7. **[macOS 27.3: New "Accessibility" Permission Warning](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/)** — 207 pts, 137 comments ([discussion](https://news.ycombinator.com/item?id=50752861))
+8. **[Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)** — 752 pts, 404 comments ([discussion](https://news.ycombinator.com/item?id=50744609))
+9. **[Laravel for COBOL](https://github.com/pihedy/laravel-cobol)** — 372 pts, 118 comments ([discussion](https://news.ycombinator.com/item?id=50748433))
+10. **[Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)** — 804 pts, 197 comments ([discussion](https://news.ycombinator.com/item?id=50749376))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver)** — ⭐ 5554 — `Rust`  
-   No description provided.
-2. **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** — ⭐ 4050 — `Python`  
-   f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
-3. **[readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound)** — ⭐ 3234 — `Rust`  
-   A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.
-4. **[sol1560/Captae](https://github.com/sol1560/Captae)** — ⭐ 1767 — `Rust`  
-   Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
-5. **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** — ⭐ 1755 — `Go`  
+1. **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** — ⭐ 5163 — `Rust`  
+   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+2. **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** — ⭐ 2215 — `C++`  
+   Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
+3. **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** — ⭐ 2034 — `Go`  
    Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
-6. **[beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)** — ⭐ 1746 — `Rust`  
-   A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.
-7. **[lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem)** — ⭐ 1496 — `Rust`  
+4. **[lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem)** — ⭐ 1868 — `Rust`  
    No description provided.
-8. **[DoubleGhosty/cool_fox](https://github.com/DoubleGhosty/cool_fox)** — ⭐ 1277 — `Rust`  
-   cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV
-9. **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** — ⭐ 1161 — `TypeScript`  
+5. **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** — ⭐ 1160 — `TypeScript`  
    Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.
-10. **[gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies)** — ⭐ 1116 — `GLSL`  
-   454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.
+6. **[paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** — ⭐ 1095 — `HTML`  
+   无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
+7. **[EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng)** — ⭐ 1048 — `C`  
+   No description provided.
+8. **[antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)** — ⭐ 836 — `TypeScript`  
+   An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
+9. **[wespreadjam/openaeo](https://github.com/wespreadjam/openaeo)** — ⭐ 819 — `Python`  
+   No description provided.
+10. **[Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)** — ⭐ 793 — `Go`  
+   去你妈的限速，百度网盘不限速下载！
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
