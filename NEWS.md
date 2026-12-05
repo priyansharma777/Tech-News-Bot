@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-04
+# 📰 Daily Tech News — 2026-12-05
 
-_Last updated: 2026-12-04 01:19 UTC_
+_Last updated: 2026-12-05 08:12 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)** — 361 pts, 151 comments ([discussion](https://news.ycombinator.com/item?id=50751083))
-2. **[Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)** — 171 pts, 38 comments ([discussion](https://news.ycombinator.com/item?id=50751970))
-3. **[How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)** — 502 pts, 415 comments ([discussion](https://news.ycombinator.com/item?id=50748168))
-4. **[Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)** — 616 pts, 229 comments ([discussion](https://news.ycombinator.com/item?id=50749139))
-5. **[I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong](https://drawsolve.com/blog/building-with-ai)** — 17 pts, 4 comments ([discussion](https://news.ycombinator.com/item?id=50754860))
-6. **[Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)** — 290 pts, 48 comments ([discussion](https://news.ycombinator.com/item?id=50750276))
-7. **[macOS 27.3: New "Accessibility" Permission Warning](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/)** — 207 pts, 137 comments ([discussion](https://news.ycombinator.com/item?id=50752861))
-8. **[Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)** — 752 pts, 404 comments ([discussion](https://news.ycombinator.com/item?id=50744609))
-9. **[Laravel for COBOL](https://github.com/pihedy/laravel-cobol)** — 372 pts, 118 comments ([discussion](https://news.ycombinator.com/item?id=50748433))
-10. **[Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)** — 804 pts, 197 comments ([discussion](https://news.ycombinator.com/item?id=50749376))
+1. **[My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)** — 508 pts, 209 comments ([discussion](https://news.ycombinator.com/item?id=50768834))
+2. **[BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)** — 70 pts, 24 comments ([discussion](https://news.ycombinator.com/item?id=50770393))
+3. **[What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)** — 77 pts, 23 comments ([discussion](https://news.ycombinator.com/item?id=50770294))
+4. **[Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)** — 869 pts, 599 comments ([discussion](https://news.ycombinator.com/item?id=50762585))
+5. **[OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)** — 179 pts, 103 comments ([discussion](https://news.ycombinator.com/item?id=50769342))
+6. **[OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)** — 173 pts, 25 comments ([discussion](https://news.ycombinator.com/item?id=50767519))
+7. **[Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench)** — 74 pts, 55 comments ([discussion](https://news.ycombinator.com/item?id=50769052))
+8. **[How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)** — 235 pts, 94 comments ([discussion](https://news.ycombinator.com/item?id=50767789))
+9. **[Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)** — 10 pts, 0 comments ([discussion](https://news.ycombinator.com/item?id=50770970))
+10. **[Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/)** — 98 pts, 43 comments ([discussion](https://news.ycombinator.com/item?id=50769304))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** — ⭐ 5163 — `Rust`  
+1. **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** — ⭐ 8225 — `Rust`  
    A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
-2. **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** — ⭐ 2215 — `C++`  
+2. **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** — ⭐ 3396 — `C++`  
    Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
-3. **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** — ⭐ 2034 — `Go`  
-   Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
-4. **[lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem)** — ⭐ 1868 — `Rust`  
-   No description provided.
-5. **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** — ⭐ 1160 — `TypeScript`  
-   Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.
-6. **[paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** — ⭐ 1095 — `HTML`  
+3. **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** — ⭐ 1503 — `Python`  
+   A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
+4. **[paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** — ⭐ 1233 — `HTML`  
    无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
-7. **[EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng)** — ⭐ 1048 — `C`  
+5. **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** — ⭐ 1162 — `TypeScript`  
+   Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.
+6. **[EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng)** — ⭐ 1127 — `C`  
    No description provided.
-8. **[antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)** — ⭐ 836 — `TypeScript`  
-   An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
-9. **[wespreadjam/openaeo](https://github.com/wespreadjam/openaeo)** — ⭐ 819 — `Python`  
-   No description provided.
-10. **[Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)** — ⭐ 793 — `Go`  
+7. **[Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)** — ⭐ 993 — `Go`  
    去你妈的限速，百度网盘不限速下载！
+8. **[MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)** — ⭐ 951 — `Unknown`  
+   No description provided.
+9. **[wespreadjam/openaeo](https://github.com/wespreadjam/openaeo)** — ⭐ 923 — `Python`  
+   No description provided.
+10. **[antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)** — ⭐ 901 — `TypeScript`  
+   An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
