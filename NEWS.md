@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-08
+# 📰 Daily Tech News — 2026-12-09
 
-_Last updated: 2026-12-08 11:06 UTC_
+_Last updated: 2026-12-09 11:49 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)** — 343 pts, 38 comments ([discussion](https://news.ycombinator.com/item?id=50805617))
-2. **[Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)** — 1075 pts, 127 comments ([discussion](https://news.ycombinator.com/item?id=50798828))
-3. **[Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)** — 636 pts, 149 comments ([discussion](https://news.ycombinator.com/item?id=50800677))
-4. **[Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)** — 261 pts, 140 comments ([discussion](https://news.ycombinator.com/item?id=50803268))
-5. **[Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973)** — 740 pts, 637 comments ([discussion](https://news.ycombinator.com/item?id=50797973))
-6. **[Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)** — 219 pts, 38 comments ([discussion](https://news.ycombinator.com/item?id=50803168))
-7. **[Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)** — 35 pts, 2 comments ([discussion](https://news.ycombinator.com/item?id=50805459))
-8. **[Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888)** — 334 pts, 240 comments ([discussion](https://news.ycombinator.com/item?id=50802204))
-9. **[21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)** — 288 pts, 92 comments ([discussion](https://news.ycombinator.com/item?id=50800830))
-10. **[Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504)** — 378 pts, 338 comments ([discussion](https://news.ycombinator.com/item?id=50796504))
+1. **[Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)** — 396 pts, 121 comments ([discussion](https://news.ycombinator.com/item?id=50818064))
+2. **[Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)** — 169 pts, 79 comments ([discussion](https://news.ycombinator.com/item?id=50818663))
+3. **[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)** — 1114 pts, 517 comments ([discussion](https://news.ycombinator.com/item?id=50810966))
+4. **[The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)** — 98 pts, 15 comments ([discussion](https://news.ycombinator.com/item?id=50780575))
+5. **[The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)** — 78 pts, 14 comments ([discussion](https://news.ycombinator.com/item?id=50819142))
+6. **[On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)** — 905 pts, 590 comments ([discussion](https://news.ycombinator.com/item?id=50809071))
+7. **[Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)** — 370 pts, 149 comments ([discussion](https://news.ycombinator.com/item?id=50813672))
+8. **[Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://twitter.com/paulmillr/status/2129049156719427881)** — 159 pts, 29 comments ([discussion](https://news.ycombinator.com/item?id=50771154))
+9. **[Vega](https://www.nianticspatial.com/blog/vega)** — 430 pts, 99 comments ([discussion](https://news.ycombinator.com/item?id=50813095))
+10. **[Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/)** — 79 pts, 7 comments ([discussion](https://news.ycombinator.com/item?id=50818230))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** — ⭐ 13356 — `Rust`  
-   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
-2. **[larpcity/larp](https://github.com/larpcity/larp)** — ⭐ 10464 — `HLSL`  
+1. **[larpcity/larp](https://github.com/larpcity/larp)** — ⭐ 13144 — `HLSL`  
    larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
-3. **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** — ⭐ 5431 — `C++`  
-   Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
-4. **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — ⭐ 3150 — `JavaScript`  
+2. **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — ⭐ 3932 — `JavaScript`  
    Game-Anything: Play Games. Learn Anything
-5. **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** — ⭐ 2095 — `C++`  
+3. **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** — ⭐ 2527 — `C++`  
    No description provided.
-6. **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** — ⭐ 1848 — `Python`  
-   A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
-7. **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** — ⭐ 1722 — `JavaScript`  
+4. **[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** — ⭐ 2363 — `Python`  
+   Curated list of awesome Claude trading resources.
+5. **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** — ⭐ 2139 — `JavaScript`  
    An Agent Skill for making pixel art games and animations
-8. **[google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers)** — ⭐ 1354 — `Lean`  
-   Open collection of machine-checked mathematical and computer science formalizations in Lean 4
-9. **[MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)** — ⭐ 1214 — `Unknown`  
-   No description provided.
-10. **[atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)** — ⭐ 1158 — `PowerShell`  
+6. **[sai2fast/zword](https://github.com/sai2fast/zword)** — ⭐ 1629 — `Rust`  
+   The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+7. **[atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)** — ⭐ 1437 — `PowerShell`  
    Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
+8. **[google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers)** — ⭐ 1430 — `Lean`  
+   Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+9. **[datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic)** — ⭐ 1297 — `Python`  
+   📚 《从零开始设计智能体》
+10. **[Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)** — ⭐ 1259 — `Python`  
+   No description provided.
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
