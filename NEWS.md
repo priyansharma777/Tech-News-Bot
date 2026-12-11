@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-10
+# 📰 Daily Tech News — 2026-12-11
 
-_Last updated: 2026-12-10 14:42 UTC_
+_Last updated: 2026-12-11 15:32 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)** — 1128 pts, 225 comments ([discussion](https://news.ycombinator.com/item?id=50837118))
-2. **[Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)** — 387 pts, 185 comments ([discussion](https://news.ycombinator.com/item?id=50836606))
-3. **[Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** — 159 pts, 37 comments ([discussion](https://news.ycombinator.com/item?id=50837516))
-4. **[Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)** — 575 pts, 331 comments ([discussion](https://news.ycombinator.com/item?id=50836021))
-5. **[Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)** — 74 pts, 18 comments ([discussion](https://news.ycombinator.com/item?id=50798046))
-6. **[AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)** — 19 pts, 0 comments ([discussion](https://news.ycombinator.com/item?id=50838361))
-7. **[Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/)** — 138 pts, 82 comments ([discussion](https://news.ycombinator.com/item?id=50835942))
-8. **[Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games)** — 53 pts, 6 comments ([discussion](https://news.ycombinator.com/item?id=50837498))
-9. **[Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)** — 389 pts, 136 comments ([discussion](https://news.ycombinator.com/item?id=50833569))
-10. **[Wonder where generic drug names come from? Two women in Chicago, that's where](https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html)** — 24 pts, 6 comments ([discussion](https://news.ycombinator.com/item?id=50821619))
+1. **[Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)** — 1135 pts, 459 comments ([discussion](https://news.ycombinator.com/item?id=50852005))
+2. **[Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)** — 798 pts, 141 comments ([discussion](https://news.ycombinator.com/item?id=50848787))
+3. **[Radius](https://earendil.com/posts/radius/)** — 26 pts, 13 comments ([discussion](https://news.ycombinator.com/item?id=50853931))
+4. **[OpenFace – a permanent archive for open-source AI models](https://openface.co/)** — 252 pts, 63 comments ([discussion](https://news.ycombinator.com/item?id=50850418))
+5. **[DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)** — 292 pts, 367 comments ([discussion](https://news.ycombinator.com/item?id=50836838))
+6. **[Don McLean has died](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)** — 190 pts, 92 comments ([discussion](https://news.ycombinator.com/item?id=50850750))
+7. **[Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)** — 261 pts, 84 comments ([discussion](https://news.ycombinator.com/item?id=50850084))
+8. **[Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)** — 263 pts, 107 comments ([discussion](https://news.ycombinator.com/item?id=50851912))
+9. **[I'm Back to Daily-Driving a BlackBerry Kind Of](https://www.scd31.com/posts/daily-driving-a-blackberry-again)** — 71 pts, 28 comments ([discussion](https://news.ycombinator.com/item?id=50799027))
+10. **[Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658)** — 383 pts, 213 comments ([discussion](https://news.ycombinator.com/item?id=50847550))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[larpcity/larp](https://github.com/larpcity/larp)** — ⭐ 15252 — `HLSL`  
-   larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
-2. **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — ⭐ 5631 — `JavaScript`  
-   Game-Anything: Play Games. Learn Anything
-3. **[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** — ⭐ 4133 — `Python`  
-   Curated list of awesome Claude trading resources.
-4. **[tiann/iDroid](https://github.com/tiann/iDroid)** — ⭐ 3840 — `C++`  
+1. **[larpcity/larp](https://github.com/larpcity/larp)** — ⭐ 15945 — `HLSL`  
+   LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
+2. **[tiann/iDroid](https://github.com/tiann/iDroid)** — ⭐ 7237 — `C++`  
    Open an app. You're in iOS.
-5. **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** — ⭐ 2809 — `C++`  
-   No description provided.
-6. **[Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)** — ⭐ 2717 — `Python`  
-   No description provided.
-7. **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** — ⭐ 2360 — `JavaScript`  
-   An Agent Skill for making pixel art games and animations
-8. **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** — ⭐ 2207 — `Python`  
+3. **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — ⭐ 6140 — `JavaScript`  
+   Game-Anything: Play Games. Learn Anything
+4. **[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** — ⭐ 4309 — `Python`  
+   Curated list of awesome Claude trading resources.
+5. **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** — ⭐ 3867 — `Python`  
+   Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+6. **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** — ⭐ 3269 — `Python`  
    The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
-9. **[sai2fast/zword](https://github.com/sai2fast/zword)** — ⭐ 2023 — `Rust`  
-   The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
-10. **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)** — ⭐ 1802 — `Rust`  
-   Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
+7. **[Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)** — ⭐ 3236 — `Python`  
+   Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
+8. **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** — ⭐ 2972 — `C++`  
+   No description provided.
+9. **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** — ⭐ 2732 — `HLSL`  
+   VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+10. **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** — ⭐ 2474 — `TypeScript`  
+   Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
