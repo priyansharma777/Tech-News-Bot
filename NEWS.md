@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-12
+# 📰 Daily Tech News — 2026-12-13
 
-_Last updated: 2026-12-12 14:58 UTC_
+_Last updated: 2026-12-13 13:43 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)** — 147 pts, 84 comments ([discussion](https://news.ycombinator.com/item?id=50864336))
-2. **[Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)** — 377 pts, 114 comments ([discussion](https://news.ycombinator.com/item?id=50863065))
-3. **[Phosphor3D (rendering 3D in HTML5 like it's 1996)](https://engineersneedart.com/blog/phosphor/phosphor.html)** — 36 pts, 5 comments ([discussion](https://news.ycombinator.com/item?id=50853798))
-4. **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)** — 1577 pts, 874 comments ([discussion](https://news.ycombinator.com/item?id=50857431))
-5. **[What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)** — 43 pts, 36 comments ([discussion](https://news.ycombinator.com/item?id=50864711))
-6. **[Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb)** — 63 pts, 33 comments ([discussion](https://news.ycombinator.com/item?id=50864434))
-7. **[Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)** — 200 pts, 69 comments ([discussion](https://news.ycombinator.com/item?id=50862859))
-8. **[Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)** — 20 pts, 23 comments ([discussion](https://news.ycombinator.com/item?id=50865159))
-9. **[Theorems That Scale](https://theorem.dev/blog/theorems-that-scale/)** — 26 pts, 1 comments ([discussion](https://news.ycombinator.com/item?id=50829712))
-10. **[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)** — 7 pts, 3 comments ([discussion](https://news.ycombinator.com/item?id=50865651))
+1. **[Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)** — 88 pts, 44 comments ([discussion](https://news.ycombinator.com/item?id=50874752))
+2. **[As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)** — 64 pts, 7 comments ([discussion](https://news.ycombinator.com/item?id=50875995))
+3. **[Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)** — 282 pts, 577 comments ([discussion](https://news.ycombinator.com/item?id=50872798))
+4. **[Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)** — 39 pts, 24 comments ([discussion](https://news.ycombinator.com/item?id=50875205))
+5. **[Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)** — 226 pts, 122 comments ([discussion](https://news.ycombinator.com/item?id=50873078))
+6. **[I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)** — 587 pts, 268 comments ([discussion](https://news.ycombinator.com/item?id=50870018))
+7. **[The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/)** — 407 pts, 223 comments ([discussion](https://news.ycombinator.com/item?id=50870672))
+8. **[A patching playbook built from 500 merged fixes](https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/)** — 22 pts, 0 comments ([discussion](https://news.ycombinator.com/item?id=50814615))
+9. **[The CertiRocq Verified Compiler](https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/)** — 32 pts, 2 comments ([discussion](https://news.ycombinator.com/item?id=50805616))
+10. **[Periodic Table of Endangered Elements](https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html)** — 13 pts, 9 comments ([discussion](https://news.ycombinator.com/item?id=50859485))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[tiann/iDroid](https://github.com/tiann/iDroid)** — ⭐ 9506 — `C++`  
+1. **[tiann/iDroid](https://github.com/tiann/iDroid)** — ⭐ 10985 — `C++`  
    Open an app. You're in iOS.
-2. **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — ⭐ 6413 — `JavaScript`  
-   Game-Anything: Play Games. Learn Anything
-3. **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** — ⭐ 5525 — `Python`  
+2. **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** — ⭐ 6068 — `Python`  
    Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
-4. **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** — ⭐ 4811 — `HLSL`  
-   VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
-5. **[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** — ⭐ 4400 — `Python`  
+3. **[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** — ⭐ 4495 — `Python`  
    Curated list of awesome Claude trading resources.
-6. **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** — ⭐ 3611 — `Python`  
+4. **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** — ⭐ 3715 — `Python`  
    The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
-7. **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** — ⭐ 2831 — `TypeScript`  
-   Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
-8. **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** — ⭐ 2822 — `Unknown`  
-   No description provided.
-9. **[anshpay/simbox](https://github.com/anshpay/simbox)** — ⭐ 2647 — `Python`  
+5. **[anshpay/simbox](https://github.com/anshpay/simbox)** — ⭐ 3043 — `Python`  
    Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
-10. **[sai2fast/zword](https://github.com/sai2fast/zword)** — ⭐ 2621 — `Rust`  
+6. **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** — ⭐ 3037 — `Unknown`  
+   No description provided.
+7. **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** — ⭐ 3026 — `TypeScript`  
+   Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
+8. **[sai2fast/zword](https://github.com/sai2fast/zword)** — ⭐ 2733 — `Rust`  
    The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+9. **[RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)** — ⭐ 2663 — `Python`  
+   Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+10. **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** — ⭐ 1713 — `Python`  
+   ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
