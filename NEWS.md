@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-13
+# 📰 Daily Tech News — 2026-12-14
 
-_Last updated: 2026-12-13 13:43 UTC_
+_Last updated: 2026-12-14 14:40 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)** — 88 pts, 44 comments ([discussion](https://news.ycombinator.com/item?id=50874752))
-2. **[As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)** — 64 pts, 7 comments ([discussion](https://news.ycombinator.com/item?id=50875995))
-3. **[Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)** — 282 pts, 577 comments ([discussion](https://news.ycombinator.com/item?id=50872798))
-4. **[Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)** — 39 pts, 24 comments ([discussion](https://news.ycombinator.com/item?id=50875205))
-5. **[Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)** — 226 pts, 122 comments ([discussion](https://news.ycombinator.com/item?id=50873078))
-6. **[I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)** — 587 pts, 268 comments ([discussion](https://news.ycombinator.com/item?id=50870018))
-7. **[The extended Riemann hypothesis](https://math.mit.edu/~drew/erh/)** — 407 pts, 223 comments ([discussion](https://news.ycombinator.com/item?id=50870672))
-8. **[A patching playbook built from 500 merged fixes](https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/)** — 22 pts, 0 comments ([discussion](https://news.ycombinator.com/item?id=50814615))
-9. **[The CertiRocq Verified Compiler](https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/)** — 32 pts, 2 comments ([discussion](https://news.ycombinator.com/item?id=50805616))
-10. **[Periodic Table of Endangered Elements](https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html)** — 13 pts, 9 comments ([discussion](https://news.ycombinator.com/item?id=50859485))
+1. **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** — 583 pts, 278 comments ([discussion](https://news.ycombinator.com/item?id=50889013))
+2. **[GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)** — 738 pts, 108 comments ([discussion](https://news.ycombinator.com/item?id=50888574))
+3. **[Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)** — 188 pts, 96 comments ([discussion](https://news.ycombinator.com/item?id=50888073))
+4. **[HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)** — 65 pts, 40 comments ([discussion](https://news.ycombinator.com/item?id=50889233))
+5. **[Falsehoods programmers believe about fonts (2018)](https://github.com/RoelN/Font-Falsehoods)** — 16 pts, 16 comments ([discussion](https://news.ycombinator.com/item?id=50889875))
+6. **[Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)** — 61 pts, 15 comments ([discussion](https://news.ycombinator.com/item?id=50888384))
+7. **[I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)** — 548 pts, 146 comments ([discussion](https://news.ycombinator.com/item?id=50882876))
+8. **[Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/)** — 23 pts, 23 comments ([discussion](https://news.ycombinator.com/item?id=50888828))
+9. **[Strudel Flow: a flow-based musical sequencer](https://xyflow.com/strudel-flow)** — 31 pts, 9 comments ([discussion](https://news.ycombinator.com/item?id=50806872))
+10. **[Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)** — 629 pts, 303 comments ([discussion](https://news.ycombinator.com/item?id=50880229))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[tiann/iDroid](https://github.com/tiann/iDroid)** — ⭐ 10985 — `C++`  
+1. **[tiann/iDroid](https://github.com/tiann/iDroid)** — ⭐ 12594 — `C++`  
    Open an app. You're in iOS.
-2. **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** — ⭐ 6068 — `Python`  
+2. **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** — ⭐ 6558 — `Python`  
    Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
-3. **[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** — ⭐ 4495 — `Python`  
+3. **[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** — ⭐ 4550 — `Python`  
    Curated list of awesome Claude trading resources.
-4. **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** — ⭐ 3715 — `Python`  
+4. **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** — ⭐ 3871 — `Python`  
    The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
-5. **[anshpay/simbox](https://github.com/anshpay/simbox)** — ⭐ 3043 — `Python`  
+5. **[anshpay/simbox](https://github.com/anshpay/simbox)** — ⭐ 3287 — `Python`  
    Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
-6. **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** — ⭐ 3037 — `Unknown`  
+6. **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** — ⭐ 3232 — `TypeScript`  
+   LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台
+7. **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** — ⭐ 3204 — `Unknown`  
    No description provided.
-7. **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** — ⭐ 3026 — `TypeScript`  
-   Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
-8. **[sai2fast/zword](https://github.com/sai2fast/zword)** — ⭐ 2733 — `Rust`  
-   The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
-9. **[RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)** — ⭐ 2663 — `Python`  
+8. **[RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)** — ⭐ 2804 — `Python`  
    Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
-10. **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** — ⭐ 1713 — `Python`  
+9. **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** — ⭐ 2283 — `Python`  
    ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
+10. **[anomalyco/tear](https://github.com/anomalyco/tear)** — ⭐ 1772 — `TypeScript`  
+   Deterministic simulation and model-based testing. Verify your code.
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
