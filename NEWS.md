@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-17
+# 📰 Daily Tech News — 2026-12-18
 
-_Last updated: 2026-12-17 06:20 UTC_
+_Last updated: 2026-12-18 05:43 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)** — 1035 pts, 418 comments ([discussion](https://news.ycombinator.com/item?id=50927980))
-2. **[The end of Anna's Archive](https://annas-archive.gl/)** — 2780 pts, 681 comments ([discussion](https://news.ycombinator.com/item?id=50924202))
-3. **[Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)** — 122 pts, 76 comments ([discussion](https://news.ycombinator.com/item?id=50930674))
-4. **[Own Your Phone](https://www.ownyourphone.org/)** — 947 pts, 268 comments ([discussion](https://news.ycombinator.com/item?id=50925154))
-5. **[Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)** — 279 pts, 99 comments ([discussion](https://news.ycombinator.com/item?id=50928210))
-6. **[Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/)** — 273 pts, 36 comments ([discussion](https://news.ycombinator.com/item?id=50926931))
-7. **[PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)** — 119 pts, 17 comments ([discussion](https://news.ycombinator.com/item?id=50928992))
-8. **[FreeBSD 15.2 Release](https://www.freebsd.org/releases/15.2R/relnotes/)** — 19 pts, 1 comments ([discussion](https://news.ycombinator.com/item?id=50900902))
-9. **[Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)** — 403 pts, 116 comments ([discussion](https://news.ycombinator.com/item?id=50924548))
-10. **[Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)** — 226 pts, 48 comments ([discussion](https://news.ycombinator.com/item?id=50927560))
+1. **[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)** — 1154 pts, 314 comments ([discussion](https://news.ycombinator.com/item?id=50940325))
+2. **[The Hacker News community in your city](https://meet.hn)** — 27 pts, 10 comments ([discussion](https://news.ycombinator.com/item?id=50947153))
+3. **[Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)** — 1394 pts, 389 comments ([discussion](https://news.ycombinator.com/item?id=50936183))
+4. **[Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)** — 175 pts, 86 comments ([discussion](https://news.ycombinator.com/item?id=50931799))
+5. **[Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)** — 322 pts, 97 comments ([discussion](https://news.ycombinator.com/item?id=50942394))
+6. **[Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)** — 878 pts, 508 comments ([discussion](https://news.ycombinator.com/item?id=50936753))
+7. **[Internet Friends](https://xkcd.com/3338/)** — 2349 pts, 464 comments ([discussion](https://news.ycombinator.com/item?id=50924121))
+8. **[Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)** — 108 pts, 85 comments ([discussion](https://news.ycombinator.com/item?id=50945279))
+9. **[Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)** — 37 pts, 7 comments ([discussion](https://news.ycombinator.com/item?id=50946331))
+10. **[1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)** — 398 pts, 193 comments ([discussion](https://news.ycombinator.com/item?id=50939439))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** — ⭐ 20752 — `Python`  
+1. **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** — ⭐ 26999 — `Python`  
    The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-2. **[saadkamal/opensky](https://github.com/saadkamal/opensky)** — ⭐ 3513 — `JavaScript`  
+2. **[saadkamal/opensky](https://github.com/saadkamal/opensky)** — ⭐ 5025 — `JavaScript`  
    The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
-3. **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** — ⭐ 3396 — `Python`  
-   ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
-4. **[anomalyco/blood](https://github.com/anomalyco/blood)** — ⭐ 2286 — `Unknown`  
+3. **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** — ⭐ 2438 — `Rust`  
+   Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+4. **[anomalyco/blood](https://github.com/anomalyco/blood)** — ⭐ 2402 — `Unknown`  
    A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
-5. **[lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)** — ⭐ 2143 — `Objective-C`  
-   No description provided.
-6. **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** — ⭐ 2128 — `C++`  
-   Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
-7. **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** — ⭐ 1465 — `Rust`  
-   Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-8. **[huami1314/Facet](https://github.com/huami1314/Facet)** — ⭐ 1194 — `Swift`  
+5. **[azakhary/humanoit](https://github.com/azakhary/humanoit)** — ⭐ 1749 — `JavaScript`  
+   Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
+6. **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** — ⭐ 1727 — `JavaScript`  
+   Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+7. **[huami1314/Facet](https://github.com/huami1314/Facet)** — ⭐ 1285 — `Swift`  
    iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)
-9. **[51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading)** — ⭐ 1154 — `Python`  
-   Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.
-10. **[ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta)** — ⭐ 1038 — `Kotlin`  
-   LSPosed (API 102) Device Region & Environment Guard Module for Android
+8. **[nexu-io/opentv](https://github.com/nexu-io/opentv)** — ⭐ 1173 — `TypeScript`  
+   🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
+9. **[cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)** — ⭐ 1093 — `Python`  
+   Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+10. **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** — ⭐ 1088 — `Python`  
+   GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
