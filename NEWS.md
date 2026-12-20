@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-19
+# 📰 Daily Tech News — 2026-12-20
 
-_Last updated: 2026-12-19 05:34 UTC_
+_Last updated: 2026-12-20 05:28 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)** — 253 pts, 211 comments ([discussion](https://news.ycombinator.com/item?id=50960304))
-2. **[Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)** — 984 pts, 292 comments ([discussion](https://news.ycombinator.com/item?id=50955002))
-3. **[Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)** — 124 pts, 74 comments ([discussion](https://news.ycombinator.com/item?id=50960211))
-4. **[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)** — 428 pts, 134 comments ([discussion](https://news.ycombinator.com/item?id=50957517))
-5. **[Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)** — 109 pts, 33 comments ([discussion](https://news.ycombinator.com/item?id=50960937))
-6. **[Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)** — 222 pts, 88 comments ([discussion](https://news.ycombinator.com/item?id=50957204))
-7. **[1970s Houseplants](https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html)** — 40 pts, 7 comments ([discussion](https://news.ycombinator.com/item?id=50914222))
-8. **[New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)** — 283 pts, 183 comments ([discussion](https://news.ycombinator.com/item?id=50957123))
-9. **[Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)** — 389 pts, 91 comments ([discussion](https://news.ycombinator.com/item?id=50958822))
-10. **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)** — 256 pts, 83 comments ([discussion](https://news.ycombinator.com/item?id=50956530))
+1. **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)** — 138 pts, 55 comments ([discussion](https://news.ycombinator.com/item?id=50972876))
+2. **[The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)** — 168 pts, 138 comments ([discussion](https://news.ycombinator.com/item?id=50972208))
+3. **[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)** — 1274 pts, 411 comments ([discussion](https://news.ycombinator.com/item?id=50968353))
+4. **[AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)** — 23 pts, 0 comments ([discussion](https://news.ycombinator.com/item?id=50973175))
+5. **[Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)** — 601 pts, 282 comments ([discussion](https://news.ycombinator.com/item?id=50971112))
+6. **[What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)** — 284 pts, 38 comments ([discussion](https://news.ycombinator.com/item?id=50965110))
+7. **[City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)** — 228 pts, 67 comments ([discussion](https://news.ycombinator.com/item?id=50955613))
+8. **[Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)** — 255 pts, 127 comments ([discussion](https://news.ycombinator.com/item?id=50961166))
+9. **[Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)** — 28 pts, 2 comments ([discussion](https://news.ycombinator.com/item?id=50972864))
+10. **[Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)** — 217 pts, 116 comments ([discussion](https://news.ycombinator.com/item?id=50951469))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** — ⭐ 31279 — `Python`  
+1. **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** — ⭐ 34256 — `Python`  
    The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-2. **[anthropics/rattle](https://github.com/anthropics/rattle)** — ⭐ 11628 — `Rust`  
+2. **[anthropics/rattle](https://github.com/anthropics/rattle)** — ⭐ 21859 — `Rust`  
    No description provided.
-3. **[saadkamal/opensky](https://github.com/saadkamal/opensky)** — ⭐ 5789 — `JavaScript`  
+3. **[saadkamal/opensky](https://github.com/saadkamal/opensky)** — ⭐ 6268 — `JavaScript`  
    The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
-4. **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** — ⭐ 3484 — `Rust`  
-   Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-5. **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** — ⭐ 2878 — `C`  
+4. **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** — ⭐ 5964 — `C`  
    LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
-6. **[azakhary/humanoit](https://github.com/azakhary/humanoit)** — ⭐ 2563 — `JavaScript`  
+5. **[azakhary/humanoit](https://github.com/azakhary/humanoit)** — ⭐ 4386 — `JavaScript`  
    Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
-7. **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** — ⭐ 2097 — `JavaScript`  
+6. **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** — ⭐ 4095 — `Rust`  
+   Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+7. **[the-shop/mitnc](https://github.com/the-shop/mitnc)** — ⭐ 3501 — `Unknown`  
+   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+8. **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** — ⭐ 2296 — `JavaScript`  
    Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
-8. **[nexu-io/opentv](https://github.com/nexu-io/opentv)** — ⭐ 1504 — `TypeScript`  
+9. **[nexu-io/opentv](https://github.com/nexu-io/opentv)** — ⭐ 1649 — `TypeScript`  
    🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
-9. **[cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)** — ⭐ 1202 — `Python`  
-   Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
-10. **[51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3)** — ⭐ 1073 — `PowerShell`  
-   unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install
+10. **[Bndrwe/bob](https://github.com/Bndrwe/bob)** — ⭐ 1502 — `Python`  
+   3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
