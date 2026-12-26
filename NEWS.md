@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-25
+# 📰 Daily Tech News — 2026-12-26
 
-_Last updated: 2026-12-25 06:42 UTC_
+_Last updated: 2026-12-26 06:25 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)** — 1367 pts, 480 comments ([discussion](https://news.ycombinator.com/item?id=51027595))
-2. **[What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)** — 99 pts, 25 comments ([discussion](https://news.ycombinator.com/item?id=51045612))
-3. **[Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)** — 130 pts, 31 comments ([discussion](https://news.ycombinator.com/item?id=51046440))
-4. **[Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)** — 920 pts, 130 comments ([discussion](https://news.ycombinator.com/item?id=50991550))
-5. **[Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)** — 464 pts, 127 comments ([discussion](https://news.ycombinator.com/item?id=51041924))
-6. **[Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)** — 70 pts, 35 comments ([discussion](https://news.ycombinator.com/item?id=51045551))
-7. **[A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)** — 243 pts, 71 comments ([discussion](https://news.ycombinator.com/item?id=51043148))
-8. **[Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)** — 1171 pts, 363 comments ([discussion](https://news.ycombinator.com/item?id=51039205))
-9. **[An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)** — 476 pts, 214 comments ([discussion](https://news.ycombinator.com/item?id=51039008))
-10. **[Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)** — 767 pts, 1060 comments ([discussion](https://news.ycombinator.com/item?id=51036098))
+1. **[Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)** — 927 pts, 316 comments ([discussion](https://news.ycombinator.com/item?id=51052051))
+2. **[Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)** — 300 pts, 514 comments ([discussion](https://news.ycombinator.com/item?id=51053147))
+3. **[Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)** — 53 pts, 31 comments ([discussion](https://news.ycombinator.com/item?id=51055742))
+4. **[End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)** — 219 pts, 205 comments ([discussion](https://news.ycombinator.com/item?id=51054158))
+5. **[Inference Cooperative](https://docs.inference.coop/)** — 334 pts, 118 comments ([discussion](https://news.ycombinator.com/item?id=51050669))
+6. **[Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)** — 156 pts, 15 comments ([discussion](https://news.ycombinator.com/item?id=51052363))
+7. **[150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)** — 81 pts, 24 comments ([discussion](https://news.ycombinator.com/item?id=51054657))
+8. **[In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)** — 30 pts, 2 comments ([discussion](https://news.ycombinator.com/item?id=51056331))
+9. **[FTLC is a _fast_ C and C++ compiler](https://github.com/rysana-os/ftlc)** — 16 pts, 5 comments ([discussion](https://news.ycombinator.com/item?id=51056627))
+10. **[A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)** — 155 pts, 85 comments ([discussion](https://news.ycombinator.com/item?id=51046184))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[the-shop/mitnc](https://github.com/the-shop/mitnc)** — ⭐ 24309 — `Unknown`  
-   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
-2. **[21ar/open-ui](https://github.com/21ar/open-ui)** — ⭐ 4340 — `Python`  
-   A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
-3. **[PycKamil/skyfall](https://github.com/PycKamil/skyfall)** — ⭐ 2745 — `Swift`  
-   A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
-4. **[yetone/alma](https://github.com/yetone/alma)** — ⭐ 2602 — `Go`  
+1. **[yetone/alma](https://github.com/yetone/alma)** — ⭐ 5359 — `Go`  
    AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-5. **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** — ⭐ 2191 — `Unknown`  
+2. **[21ar/open-ui](https://github.com/21ar/open-ui)** — ⭐ 4740 — `Python`  
+   A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
+3. **[fursonek/smooth](https://github.com/fursonek/smooth)** — ⭐ 3513 — `Rust`  
+   A bar, home panel, Start and window switcher for Windows 11, written in Rust
+4. **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** — ⭐ 2643 — `Unknown`  
    Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
-6. **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** — ⭐ 2166 — `Python`  
-   Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
-7. **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** — ⭐ 1799 — `TypeScript`  
-   Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
-8. **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** — ⭐ 1561 — `Python`  
+5. **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** — ⭐ 1583 — `Python`  
    Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。
-9. **[RitOnchain/opentick](https://github.com/RitOnchain/opentick)** — ⭐ 1548 — `HTML`  
-   Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.
-10. **[xingrui7878-crypto/LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop)** — ⭐ 1248 — `TypeScript`  
-   LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。
+6. **[adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert)** — ⭐ 1205 — `Python`  
+   Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
+7. **[whstudio123/ChipCell](https://github.com/whstudio123/ChipCell)** — ⭐ 1205 — `C`  
+   A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.
+8. **[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)** — ⭐ 1194 — `Python`  
+   AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
+9. **[qybaihe/skyphone](https://github.com/qybaihe/skyphone)** — ⭐ 1166 — `Rust`  
+   Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.
+10. **[thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol)** — ⭐ 965 — `Python`  
+   A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
