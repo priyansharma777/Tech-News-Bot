@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-28
+# 📰 Daily Tech News — 2026-12-29
 
-_Last updated: 2026-12-28 07:10 UTC_
+_Last updated: 2026-12-29 07:31 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)** — 198 pts, 43 comments ([discussion](https://news.ycombinator.com/item?id=51081074))
-2. **[M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)** — 388 pts, 208 comments ([discussion](https://news.ycombinator.com/item?id=51080048))
-3. **[Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)** — 1345 pts, 586 comments ([discussion](https://news.ycombinator.com/item?id=51074546))
-4. **[University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)** — 60 pts, 5 comments ([discussion](https://news.ycombinator.com/item?id=51081476))
-5. **[Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)** — 954 pts, 265 comments ([discussion](https://news.ycombinator.com/item?id=51080837))
-6. **[Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)** — 126 pts, 49 comments ([discussion](https://news.ycombinator.com/item?id=51079983))
-7. **[Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)** — 87 pts, 194 comments ([discussion](https://news.ycombinator.com/item?id=51080177))
-8. **[FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)** — 34 pts, 0 comments ([discussion](https://news.ycombinator.com/item?id=51081936))
-9. **[AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)** — 106 pts, 59 comments ([discussion](https://news.ycombinator.com/item?id=51079804))
-10. **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** — 544 pts, 96 comments ([discussion](https://news.ycombinator.com/item?id=51075712))
+1. **[AI Is Making Everything Sound the Same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)** — 80 pts, 35 comments ([discussion](https://news.ycombinator.com/item?id=51099528))
+2. **[Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)** — 419 pts, 286 comments ([discussion](https://news.ycombinator.com/item?id=51097445))
+3. **[rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)** — 47 pts, 9 comments ([discussion](https://news.ycombinator.com/item?id=51099356))
+4. **[OpenRouter for Uncensored Models](https://openuncensored.com)** — 152 pts, 71 comments ([discussion](https://news.ycombinator.com/item?id=51097527))
+5. **[Claymation with Three.js](https://github.com/fournarin/claymation)** — 786 pts, 135 comments ([discussion](https://news.ycombinator.com/item?id=51090336))
+6. **[Humane](https://www.yanirnulman.com/humane)** — 169 pts, 69 comments ([discussion](https://news.ycombinator.com/item?id=51097400))
+7. **[What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)** — 416 pts, 121 comments ([discussion](https://news.ycombinator.com/item?id=51092981))
+8. **[The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)** — 497 pts, 254 comments ([discussion](https://news.ycombinator.com/item?id=51093131))
+9. **[NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)** — 57 pts, 24 comments ([discussion](https://news.ycombinator.com/item?id=51071582))
+10. **[Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)** — 536 pts, 138 comments ([discussion](https://news.ycombinator.com/item?id=51090466))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[fursonek/smooth](https://github.com/fursonek/smooth)** — ⭐ 9414 — `Rust`  
+1. **[fursonek/smooth](https://github.com/fursonek/smooth)** — ⭐ 11115 — `Rust`  
    A bar, home panel, Start and window switcher for Windows 11, written in Rust
-2. **[yetone/alma](https://github.com/yetone/alma)** — ⭐ 7292 — `Go`  
+2. **[yetone/alma](https://github.com/yetone/alma)** — ⭐ 7857 — `Go`  
    AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-3. **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** — ⭐ 4875 — `C`  
+3. **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** — ⭐ 6237 — `C`  
    A code-first film studio written in Blood
-4. **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — ⭐ 3566 — `JavaScript`  
+4. **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — ⭐ 4468 — `JavaScript`  
    A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-5. **[arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter)** — ⭐ 3105 — `Unknown`  
-   Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com
-6. **[jualatikah/rob](https://github.com/jualatikah/rob)** — ⭐ 2648 — `CSS`  
-   No description provided.
-7. **[User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator)** — ⭐ 2615 — `Unknown`  
+5. **[User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator)** — ⭐ 2987 — `Unknown`  
    2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
-8. **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** — ⭐ 1736 — `C++`  
-   FTLC is a C and C++ compiler
-9. **[ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop)** — ⭐ 1645 — `HTML`  
-   Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-10. **[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)** — ⭐ 1562 — `JavaScript`  
+6. **[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)** — ⭐ 2722 — `JavaScript`  
    轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
+7. **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** — ⭐ 1963 — `C++`  
+   FTLC is a C and C++ compiler
+8. **[canaone-ca/canada-one](https://github.com/canaone-ca/canada-one)** — ⭐ 1959 — `JavaScript`  
+   Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
+9. **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** — ⭐ 1869 — `C++`  
+   Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
+10. **[brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor)** — ⭐ 1554 — `Swift`  
+   Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
