@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-29
+# 📰 Daily Tech News — 2026-12-30
 
-_Last updated: 2026-12-29 07:31 UTC_
+_Last updated: 2026-12-30 06:58 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[AI Is Making Everything Sound the Same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)** — 80 pts, 35 comments ([discussion](https://news.ycombinator.com/item?id=51099528))
-2. **[Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)** — 419 pts, 286 comments ([discussion](https://news.ycombinator.com/item?id=51097445))
-3. **[rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)** — 47 pts, 9 comments ([discussion](https://news.ycombinator.com/item?id=51099356))
-4. **[OpenRouter for Uncensored Models](https://openuncensored.com)** — 152 pts, 71 comments ([discussion](https://news.ycombinator.com/item?id=51097527))
-5. **[Claymation with Three.js](https://github.com/fournarin/claymation)** — 786 pts, 135 comments ([discussion](https://news.ycombinator.com/item?id=51090336))
-6. **[Humane](https://www.yanirnulman.com/humane)** — 169 pts, 69 comments ([discussion](https://news.ycombinator.com/item?id=51097400))
-7. **[What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)** — 416 pts, 121 comments ([discussion](https://news.ycombinator.com/item?id=51092981))
-8. **[The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)** — 497 pts, 254 comments ([discussion](https://news.ycombinator.com/item?id=51093131))
-9. **[NetBSD: The operating system that refuses to retire](https://yespress.io/netbsd)** — 57 pts, 24 comments ([discussion](https://news.ycombinator.com/item?id=51071582))
-10. **[Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)** — 536 pts, 138 comments ([discussion](https://news.ycombinator.com/item?id=51090466))
+1. **[A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)** — 991 pts, 406 comments ([discussion](https://news.ycombinator.com/item?id=51109070))
+2. **[France's National Assembly website defaced](https://www.assemblee-nationale.fr/)** — 103 pts, 20 comments ([discussion](https://news.ycombinator.com/item?id=51114179))
+3. **[Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)** — 483 pts, 348 comments ([discussion](https://news.ycombinator.com/item?id=51109767))
+4. **[Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)** — 236 pts, 22 comments ([discussion](https://news.ycombinator.com/item?id=51111927))
+5. **[Europe's Electricity, Live](https://380kv.eu/)** — 667 pts, 276 comments ([discussion](https://news.ycombinator.com/item?id=51106419))
+6. **[Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)** — 270 pts, 33 comments ([discussion](https://news.ycombinator.com/item?id=51106581))
+7. **[Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)** — 5 pts, 0 comments ([discussion](https://news.ycombinator.com/item?id=51115249))
+8. **[Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)** — 158 pts, 63 comments ([discussion](https://news.ycombinator.com/item?id=51114459))
+9. **[The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)** — 219 pts, 116 comments ([discussion](https://news.ycombinator.com/item?id=51105149))
+10. **[ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)** — 216 pts, 35 comments ([discussion](https://news.ycombinator.com/item?id=51109304))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[fursonek/smooth](https://github.com/fursonek/smooth)** — ⭐ 11115 — `Rust`  
+1. **[fursonek/smooth](https://github.com/fursonek/smooth)** — ⭐ 12419 — `Rust`  
    A bar, home panel, Start and window switcher for Windows 11, written in Rust
-2. **[yetone/alma](https://github.com/yetone/alma)** — ⭐ 7857 — `Go`  
+2. **[yetone/alma](https://github.com/yetone/alma)** — ⭐ 8140 — `Go`  
    AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-3. **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** — ⭐ 6237 — `C`  
+3. **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** — ⭐ 7101 — `C`  
    A code-first film studio written in Blood
-4. **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — ⭐ 4468 — `JavaScript`  
+4. **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — ⭐ 5100 — `JavaScript`  
    A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-5. **[User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator)** — ⭐ 2987 — `Unknown`  
-   2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
-6. **[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)** — ⭐ 2722 — `JavaScript`  
-   轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
-7. **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** — ⭐ 1963 — `C++`  
-   FTLC is a C and C++ compiler
-8. **[canaone-ca/canada-one](https://github.com/canaone-ca/canada-one)** — ⭐ 1959 — `JavaScript`  
-   Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
-9. **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** — ⭐ 1869 — `C++`  
+5. **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** — ⭐ 2754 — `C`  
+   An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
+6. **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** — ⭐ 2681 — `C++`  
    Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
-10. **[brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor)** — ⭐ 1554 — `Swift`  
-   Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
+7. **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** — ⭐ 2091 — `TypeScript`  
+   GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
+8. **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** — ⭐ 2081 — `C++`  
+   FTLC is a C and C++ compiler
+9. **[canaone-ca/canada-one](https://github.com/canaone-ca/canada-one)** — ⭐ 1954 — `JavaScript`  
+   Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
+10. **[NarYuki/Droidmony](https://github.com/NarYuki/Droidmony)** — ⭐ 1909 — `Kotlin`  
+   HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
