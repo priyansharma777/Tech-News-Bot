@@ -1,42 +1,42 @@
-# 📰 Daily Tech News — 2026-12-31
+# 📰 Daily Tech News — 2027-01-01
 
-_Last updated: 2026-12-31 07:01 UTC_
+_Last updated: 2027-01-01 07:26 UTC_
 
 ## 🔥 Hacker News — Top Stories
 
-1. **[Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)** — 492 pts, 319 comments ([discussion](https://news.ycombinator.com/item?id=51125724))
-2. **[Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)** — 1067 pts, 492 comments ([discussion](https://news.ycombinator.com/item?id=51120999))
-3. **[How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)** — 921 pts, 194 comments ([discussion](https://news.ycombinator.com/item?id=51120884))
-4. **[Computer, Please](https://computerplease.dev/)** — 139 pts, 42 comments ([discussion](https://news.ycombinator.com/item?id=51127216))
-5. **[Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)** — 491 pts, 151 comments ([discussion](https://news.ycombinator.com/item?id=51120843))
-6. **[Down the USB-C rabbit hole](https://chuck.is/usb-c/)** — 388 pts, 234 comments ([discussion](https://news.ycombinator.com/item?id=51121362))
-7. **[Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)** — 125 pts, 52 comments ([discussion](https://news.ycombinator.com/item?id=51116563))
-8. **[BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)** — 153 pts, 45 comments ([discussion](https://news.ycombinator.com/item?id=51125212))
-9. **[Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641)** — 88 pts, 29 comments ([discussion](https://news.ycombinator.com/item?id=51122603))
-10. **[Vegetables are now half as nutritious than 60 years ago?](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html)** — 330 pts, 153 comments ([discussion](https://news.ycombinator.com/item?id=51120890))
+1. **[The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)** — 287 pts, 53 comments ([discussion](https://news.ycombinator.com/item?id=51137492))
+2. **[River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)** — 787 pts, 190 comments ([discussion](https://news.ycombinator.com/item?id=51136885))
+3. **[Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/)** — 64 pts, 2 comments ([discussion](https://news.ycombinator.com/item?id=51139122))
+4. **[Bliss lies on the other side of boredom](https://www.henrikkarlsson.xyz/p/boredom)** — 73 pts, 4 comments ([discussion](https://news.ycombinator.com/item?id=51136895))
+5. **[Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)** — 832 pts, 601 comments ([discussion](https://news.ycombinator.com/item?id=51134890))
+6. **[Another jaguar spotted in Arizona, raising hope for species in US](https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91)** — 29 pts, 1 comments ([discussion](https://news.ycombinator.com/item?id=51114427))
+7. **[The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)** — 48 pts, 8 comments ([discussion](https://news.ycombinator.com/item?id=51142878))
+8. **[Brain scans show children with ADHD fall into 2 opposite neurological profiles](https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles)** — 68 pts, 27 comments ([discussion](https://news.ycombinator.com/item?id=51133319))
+9. **[Optimus Gen 3 plays soccer [video]](https://www.youtube.com/watch?v=QdqXwaX1sqg)** — 84 pts, 64 comments ([discussion](https://news.ycombinator.com/item?id=51137210))
+10. **[Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/)** — 14 pts, 1 comments ([discussion](https://news.ycombinator.com/item?id=51143447))
 
 ## ⭐ Trending GitHub Repositories (last 7 days)
 
-1. **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** — ⭐ 7913 — `C`  
-   A code-first film studio written in Blood
-2. **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — ⭐ 5649 — `JavaScript`  
-   A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-3. **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** — ⭐ 3921 — `Rust`  
+1. **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** — ⭐ 4641 — `Rust`  
    An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
-4. **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** — ⭐ 3610 — `C++`  
+2. **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** — ⭐ 4609 — `C++`  
    Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
-5. **[NarYuki/Droidmony](https://github.com/NarYuki/Droidmony)** — ⭐ 2890 — `Kotlin`  
-   HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
-6. **[DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)** — ⭐ 2728 — `Python`  
+3. **[DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)** — ⭐ 4297 — `Python`  
    Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
-7. **[constantterm/gln](https://github.com/constantterm/gln)** — ⭐ 2644 — `Lean`  
+4. **[NarYuki/Droidmony](https://github.com/NarYuki/Droidmony)** — ⭐ 3409 — `Kotlin`  
+   HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
+5. **[constantterm/gln](https://github.com/constantterm/gln)** — ⭐ 3038 — `Lean`  
    No description provided.
-8. **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** — ⭐ 2189 — `C++`  
-   FTLC is a C and C++ compiler
-9. **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** — ⭐ 2138 — `TypeScript`  
+6. **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** — ⭐ 2161 — `TypeScript`  
    GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
-10. **[brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor)** — ⭐ 1768 — `Swift`  
-   Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
+7. **[mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy)** — ⭐ 1807 — `Python`  
+   自然な乳揺れを、科学する。Natural Breast Motion Physics in Python
+8. **[colombo-77/Trapman](https://github.com/colombo-77/Trapman)** — ⭐ 1539 — `JavaScript`  
+   Endless honeypot maze for AI attack agents
+9. **[andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot)** — ⭐ 1375 — `TypeScript`  
+   An anime character built from code in Clay Engine
+10. **[WindySha/WinDroid](https://github.com/WindySha/WinDroid)** — ⭐ 1349 — `C++`  
+   Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.
 
 ---
 _Generated automatically by [Automated Daily Tech News](.github/workflows/daily_news.yml)._
